@@ -1,1 +1,0 @@
-# AB_test_gamification_vk
